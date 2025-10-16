@@ -1,0 +1,2 @@
+# SPRINGBOOT_STUDENT_LIBRARY_MANAGEMENT_SYSTEM_WITH_MYSQL
+This project showcases efficient student library management System with Springboot and MySql Connectivity
